@@ -34,19 +34,7 @@ Spice-Garden/
 
 *Note: Your actual image folder name may differ.*
 
-## 🚀 How to Run the Project
 
-1. Clone this repository:
-
-   ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
-   ```
-
-2. Open the project folder in VS Code.
-3. Open `index.html` in your browser.
-4. Explore the website and test its features.
-
-You can also use the Live Server extension in VS Code.
 
 ## 📌 Future Enhancements
 
